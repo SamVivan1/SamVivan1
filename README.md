@@ -1,6 +1,6 @@
 <!-- Header Gif -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif" alt="Hi, I'm SamVivan!" />
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExenJvdzZlc285ZXNqdTlsZWt0aWR2djd3anZ1Zmg2Y2dsd3hpZzhndyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KxbHmvL3MGcctzlfdX/giphy.gif" alt="Hi, I'm SamVivan!" />
 </p>
 
 <!-- Title -->
