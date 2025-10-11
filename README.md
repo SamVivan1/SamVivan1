@@ -1,6 +1,6 @@
 <!-- Header Gif -->
-<p align="center">
-  <img src="tenor.gif" alt="Hi, I'm SamVivan!" />
+<p align="center" style="margin: 0; padding: 0;">
+  <img src="tenor.gif" alt="Hi, I'm SamVivan!" style="width:100%; height:auto; object-fit:cover; display:block; margin:0; padding:0;" />
 </p>
 
 <!-- Title -->
