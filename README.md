@@ -1,6 +1,6 @@
 <!-- Header Gif -->
 <p align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExenJvdzZlc285ZXNqdTlsZWt0aWR2djd3anZ1Zmg2Y2dsd3hpZzhndyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KxbHmvL3MGcctzlfdX/giphy.gif" alt="Hi, I'm SamVivan!" />
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjU2bTEyZWw4cGlyYjE4M3Bjbnd0bWc3YWE2cXplcnFnZjZtNjgwNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1BgqtRVZH0w9OFefkf/giphy.gif" alt="Hi, I'm SamVivan!" />
 </p>
 
 <!-- Title -->
