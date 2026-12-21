@@ -11,33 +11,48 @@
 
 <br />
 
+<h3><img src="assets/icons/about.svg" alt="" align="top" />&nbsp; About</h3>
+
+<p align="center">
+  <img src="assets/about.svg" alt="Computer Engineering student in Banda Aceh, focused on DevOps, homelab and web. Open to internship and entry-level roles." width="100%" />
+</p>
+
+<h3><img src="assets/icons/journey.svg" alt="" align="top" />&nbsp; Certifications</h3>
+
+<p align="center">
+  <img src="assets/journey.svg" alt="Certification timeline from May 2024 to August 2025" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Verify: <a href="https://www.samvivan.my.id/Sertifikat/Sertifikat_MUHAMMAD%20BINTANG%20PANJI%20KUSUMA_Junior%20Network%20Administrator.pdf">Junior Network Administrator</a> &middot; <a href="https://inxignia.soi.asia/public/assertions/9lk3kQQJSQmIch1IPTnhGw">APIE Advanced Camp</a> &middot; <a href="https://inxignia.soi.asia/public/assertions/7x3K4JAIQNCbidRPAmdhnw">Service Design</a> &middot; <a href="https://inxignia.soi.asia/public/assertions/LvCIwk06SAaa8MwvHB1TdA">APIE Camp</a> &middot; <a href="https://inxignia.soi.asia/public/assertions/m26AYBDLRQetb77bI3XDtw">Understanding the Internet</a></sub>
+</p>
+
+<h3><img src="assets/icons/homelab.svg" alt="" align="top" />&nbsp; Homelab</h3>
+
+<p align="center">
+  <img src="assets/homelab.svg" alt="Homelab with 66 Docker containers for media, photos, documents, automation, networking and operations" width="100%" />
+</p>
+
+<h3><img src="assets/icons/printing.svg" alt="" align="top" />&nbsp; 3D Printing</h3>
+
+<p align="center">
+  <a href="https://protoprime3d.my.id"><img src="assets/printing.svg" alt="ProtoPrime3D, FDM 3D printing service in Banda Aceh" width="100%" /></a>
+</p>
+
 <h3><img src="assets/icons/workbench.svg" alt="" align="top" />&nbsp; Workbench</h3>
 
 <p align="center">
   <img src="assets/workbench.svg" alt="Electronics, embedded, homelab, containers, automation, security, desktop and web" width="100%" />
 </p>
 
-<h3><img src="assets/icons/activity.svg" alt="" align="top" />&nbsp; Activity</h3>
-
-<p align="center">
-  <img src="assets/activity.svg" alt="GitHub contributions, streaks and top languages" width="100%" />
-</p>
-
-<h3><img src="assets/icons/projects.svg" alt="" align="top" />&nbsp; Projects</h3>
-
-<p align="center">
-  <a href="https://github.com/SamVivan1/octopad-rs"><img src="assets/cards/octopad-rs.svg" alt="OctoPad" width="49%" /></a>
-  <a href="https://github.com/SamVivan1/octopad-firmware"><img src="assets/cards/octopad-firmware.svg" alt="OctoPad Firmware" width="49%" /></a>
-  <a href="https://github.com/SamVivan1/samvivan-gnome-widget"><img src="assets/cards/samvivan-gnome-widget.svg" alt="GNOME Desktop Widget" width="49%" /></a>
-  <a href="https://github.com/SamVivan1/kodeqr"><img src="assets/cards/kodeqr.svg" alt="KodeQR" width="49%" /></a>
-  <a href="https://github.com/SamVivan1/Lyra"><img src="assets/cards/Lyra.svg" alt="Lyra" width="49%" /></a>
-  <a href="https://github.com/SamVivan1/Portfolio-v1.0"><img src="assets/cards/Portfolio-v1.0.svg" alt="Pixel Homelab Portfolio" width="49%" /></a>
-  <a href="https://github.com/SamVivan1/homelab-composes"><img src="assets/cards/homelab-composes.svg" alt="Homelab Composes" width="49%" /></a>
-  <a href="https://github.com/SamVivan1/n8n-Workflows-Backup"><img src="assets/cards/n8n-Workflows-Backup.svg" alt="n8n Workflows Backup" width="49%" /></a>
-</p>
-
 <h3><img src="assets/icons/stack.svg" alt="" align="top" />&nbsp; Stack</h3>
 
 <p align="center">
   <img src="assets/stack.svg" alt="Rust, C++, Python, TypeScript, JavaScript, Bash, Node.js, React, Next.js, Tailwind, Fedora, Arch, Ubuntu, Docker, AWS, Git, Arduino, ESP32, GNOME, n8n" width="100%" />
+</p>
+
+<h3><img src="assets/icons/activity.svg" alt="" align="top" />&nbsp; Activity</h3>
+
+<p align="center">
+  <img src="assets/activity.svg" alt="GitHub contributions, streaks and top languages" width="100%" />
 </p>

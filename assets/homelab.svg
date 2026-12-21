@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="296" viewBox="0 0 860 296" role="img" aria-label="Homelab: 66 Docker containers on Ubuntu 26.04 LTS. Media: Jellyfin, *arr, Navidrome, Seerr; Photos &amp; files: Immich, Nextcloud; Documents: Paperless-ngx; Automation: n8n, Home Assistant, ESPHome, Mosquitto; Network: Pi-hole, Samba, reverse proxy; Operations: Portainer, Watchtower, Dashdot">
+<title>Homelab: 66 Docker containers on Ubuntu 26.04 LTS. Media: Jellyfin, *arr, Navidrome, Seerr; Photos &amp; files: Immich, Nextcloud; Documents: Paperless-ngx; Automation: n8n, Home Assistant, ESPHome, Mosquitto; Network: Pi-hole, Samba, reverse proxy; Operations: Portainer, Watchtower, Dashdot</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.in{animation:in .6s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.led{animation:blink 2.2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="859" height="295" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g class="in" style="animation-delay:0s"><text x="90" y="46" font-size="26" font-weight="700" text-anchor="middle" fill="#b366ff">66</text>
+<text x="90" y="68" font-size="11" text-anchor="middle" fill="#8b949e">Docker containers</text></g>
+<g class="in" style="animation-delay:0.08s"><text x="260" y="46" font-size="17" font-weight="700" text-anchor="middle" fill="#e6edf3">Ryzen 5 4600G</text>
+<text x="260" y="68" font-size="11" text-anchor="middle" fill="#8b949e">processor</text></g>
+<g class="in" style="animation-delay:0.16s"><text x="430" y="46" font-size="17" font-weight="700" text-anchor="middle" fill="#e6edf3">14 GB</text>
+<text x="430" y="68" font-size="11" text-anchor="middle" fill="#8b949e">memory</text></g>
+<g class="in" style="animation-delay:0.24s"><text x="600" y="46" font-size="17" font-weight="700" text-anchor="middle" fill="#e6edf3">~3.7 TB</text>
+<text x="600" y="68" font-size="11" text-anchor="middle" fill="#8b949e">storage</text></g>
+<g class="in" style="animation-delay:0.32s"><text x="770" y="46" font-size="17" font-weight="700" text-anchor="middle" fill="#e6edf3">26.04 LTS</text>
+<text x="770" y="68" font-size="11" text-anchor="middle" fill="#8b949e">Ubuntu</text></g>
+<g class="in" style="animation-delay:0.4s"><rect x="24" y="92" width="264" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
+<svg x="38" y="106" width="16" height="16" viewBox="0 0 16 16" fill="#b366ff"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm4.879-2.773 4.264 2.559a.25.25 0 0 1 0 .428l-4.264 2.559A.25.25 0 0 1 6 10.559V5.442a.25.25 0 0 1 .379-.215Z"/></svg><text x="62" y="119" font-size="13" font-weight="600" fill="#e6edf3">Media</text>
+<circle class="led" style="animation-delay:-0.00s" cx="270" cy="113" r="4" fill="#3fb950"/>
+<text x="38" y="142" font-size="12" fill="#8b949e">Jellyfin, *arr</text><text x="38" y="159" font-size="12" fill="#8b949e">Navidrome, Seerr</text></g>
+<g class="in" style="animation-delay:0.5s"><rect x="298" y="92" width="264" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
+<svg x="312" y="106" width="16" height="16" viewBox="0 0 16 16" fill="#b366ff"><path d="M16 13.25A1.75 1.75 0 0 1 14.25 15H1.75A1.75 1.75 0 0 1 0 13.25V2.75C0 1.784.784 1 1.75 1h12.5c.966 0 1.75.784 1.75 1.75ZM1.75 2.5a.25.25 0 0 0-.25.25v10.5c0 .138.112.25.25.25h.94l.03-.03 6.077-6.078a1.75 1.75 0 0 1 2.412-.06L14.5 10.31V2.75a.25.25 0 0 0-.25-.25Zm12.5 11a.25.25 0 0 0 .25-.25v-.917l-4.298-3.889a.25.25 0 0 0-.344.009L4.81 13.5ZM7 6a2 2 0 1 1-3.999.001A2 2 0 0 1 7 6ZM5.5 6a.5.5 0 1 0-1 0 .5.5 0 0 0 1 0Z"/></svg><text x="336" y="119" font-size="13" font-weight="600" fill="#e6edf3">Photos &amp; files</text>
+<circle class="led" style="animation-delay:-0.37s" cx="544" cy="113" r="4" fill="#3fb950"/>
+<text x="312" y="142" font-size="12" fill="#8b949e">Immich</text><text x="312" y="159" font-size="12" fill="#8b949e">Nextcloud</text></g>
+<g class="in" style="animation-delay:0.6s"><rect x="572" y="92" width="264" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
+<svg x="586" y="106" width="16" height="16" viewBox="0 0 16 16" fill="#b366ff"><path d="M2 1.75C2 .784 2.784 0 3.75 0h6.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0 1 13.25 16h-9.5A1.75 1.75 0 0 1 2 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h9.5a.25.25 0 0 0 .25-.25V6h-2.75A1.75 1.75 0 0 1 9 4.25V1.5Zm6.75.062V4.25c0 .138.112.25.25.25h2.688l-.011-.013-2.914-2.914-.013-.011Z"/></svg><text x="610" y="119" font-size="13" font-weight="600" fill="#e6edf3">Documents</text>
+<circle class="led" style="animation-delay:-0.74s" cx="818" cy="113" r="4" fill="#3fb950"/>
+<text x="586" y="142" font-size="12" fill="#8b949e">Paperless-ngx</text></g>
+<g class="in" style="animation-delay:0.7s"><rect x="24" y="182" width="264" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
+<svg x="38" y="196" width="16" height="16" viewBox="0 0 16 16" fill="#b366ff"><path d="M0 1.75C0 .784.784 0 1.75 0h3.5C6.216 0 7 .784 7 1.75v3.5A1.75 1.75 0 0 1 5.25 7H4v4a1 1 0 0 0 1 1h4v-1.25C9 9.784 9.784 9 10.75 9h3.5c.966 0 1.75.784 1.75 1.75v3.5A1.75 1.75 0 0 1 14.25 16h-3.5A1.75 1.75 0 0 1 9 14.25v-.75H5A2.5 2.5 0 0 1 2.5 11V7h-.75A1.75 1.75 0 0 1 0 5.25Zm1.75-.25a.25.25 0 0 0-.25.25v3.5c0 .138.112.25.25.25h3.5a.25.25 0 0 0 .25-.25v-3.5a.25.25 0 0 0-.25-.25Zm9 9a.25.25 0 0 0-.25.25v3.5c0 .138.112.25.25.25h3.5a.25.25 0 0 0 .25-.25v-3.5a.25.25 0 0 0-.25-.25Z"/></svg><text x="62" y="209" font-size="13" font-weight="600" fill="#e6edf3">Automation</text>
+<circle class="led" style="animation-delay:-1.11s" cx="270" cy="203" r="4" fill="#3fb950"/>
+<text x="38" y="232" font-size="12" fill="#8b949e">n8n, Home Assistant</text><text x="38" y="249" font-size="12" fill="#8b949e">ESPHome, Mosquitto</text></g>
+<g class="in" style="animation-delay:0.8s"><rect x="298" y="182" width="264" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
+<svg x="312" y="196" width="16" height="16" viewBox="0 0 16 16" fill="#b366ff"><path d="M7.467.133a1.748 1.748 0 0 1 1.066 0l5.25 1.68A1.75 1.75 0 0 1 15 3.48V7c0 1.566-.32 3.182-1.303 4.682-.983 1.498-2.585 2.813-5.032 3.855a1.697 1.697 0 0 1-1.33 0c-2.447-1.042-4.049-2.357-5.032-3.855C1.32 10.182 1 8.566 1 7V3.48a1.75 1.75 0 0 1 1.217-1.667Zm.61 1.429a.25.25 0 0 0-.153 0l-5.25 1.68a.25.25 0 0 0-.174.238V7c0 1.358.275 2.666 1.057 3.86.784 1.194 2.121 2.34 4.366 3.297a.196.196 0 0 0 .154 0c2.245-.956 3.582-2.104 4.366-3.298C13.225 9.666 13.5 8.36 13.5 7V3.48a.251.251 0 0 0-.174-.237l-5.25-1.68ZM8.75 4.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 1.5 0ZM9 10.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg><text x="336" y="209" font-size="13" font-weight="600" fill="#e6edf3">Network</text>
+<circle class="led" style="animation-delay:-1.48s" cx="544" cy="203" r="4" fill="#3fb950"/>
+<text x="312" y="232" font-size="12" fill="#8b949e">Pi-hole, Samba</text><text x="312" y="249" font-size="12" fill="#8b949e">reverse proxy</text></g>
+<g class="in" style="animation-delay:0.9s"><rect x="572" y="182" width="264" height="80" rx="10" fill="#161b22" stroke="#30363d"/>
+<svg x="586" y="196" width="16" height="16" viewBox="0 0 16 16" fill="#b366ff"><path d="M6 2c.306 0 .582.187.696.471L10 10.731l1.304-3.26A.751.751 0 0 1 12 7h3.25a.75.75 0 0 1 0 1.5h-2.742l-1.812 4.528a.751.751 0 0 1-1.392 0L6 4.77 4.696 8.03A.75.75 0 0 1 4 8.5H.75a.75.75 0 0 1 0-1.5h2.742l1.812-4.529A.751.751 0 0 1 6 2Z"/></svg><text x="610" y="209" font-size="13" font-weight="600" fill="#e6edf3">Operations</text>
+<circle class="led" style="animation-delay:-1.85s" cx="818" cy="203" r="4" fill="#3fb950"/>
+<text x="586" y="232" font-size="12" fill="#8b949e">Portainer</text><text x="586" y="249" font-size="12" fill="#8b949e">Watchtower, Dashdot</text></g>
+<text x="836" y="285" font-size="10" text-anchor="end" fill="#8b949e">snapshot, Nov 2026</text>
+</svg>

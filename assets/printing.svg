@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="184" viewBox="0 0 860 184" role="img" aria-label="ProtoPrime3D, FDM 3D printing in Banda Aceh. Machine: Bambu Lab A1 mini; Build volume: 180 x 180 x 180 mm; Layer height: 0.1 mm; Materials: PLA+, PETG, TPU; Lead time: 2 to 5 working days">
+<title>ProtoPrime3D, FDM 3D printing in Banda Aceh. Machine: Bambu Lab A1 mini; Build volume: 180 x 180 x 180 mm; Layer height: 0.1 mm; Materials: PLA+, PETG, TPU; Lead time: 2 to 5 working days</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.in{animation:in .6s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.layer{animation-duration:7s;animation-timing-function:step-end;animation-iteration-count:infinite}
+@keyframes layer0{0%{opacity:1}0.10%{opacity:1}}
+@keyframes layer1{0%{opacity:0}5.71%{opacity:1}}
+@keyframes layer2{0%{opacity:0}11.43%{opacity:1}}
+@keyframes layer3{0%{opacity:0}17.14%{opacity:1}}
+@keyframes layer4{0%{opacity:0}22.86%{opacity:1}}
+@keyframes layer5{0%{opacity:0}28.57%{opacity:1}}
+@keyframes layer6{0%{opacity:0}34.29%{opacity:1}}
+@keyframes layer7{0%{opacity:0}40.00%{opacity:1}}
+@keyframes layer8{0%{opacity:0}45.71%{opacity:1}}
+@keyframes layer9{0%{opacity:0}51.43%{opacity:1}}
+@keyframes layer10{0%{opacity:0}57.14%{opacity:1}}
+@keyframes layer11{0%{opacity:0}62.86%{opacity:1}}
+@keyframes layer12{0%{opacity:0}68.57%{opacity:1}}
+@keyframes layer13{0%{opacity:0}74.29%{opacity:1}}
+.sweep{animation:sweep .8s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:translateX(-55px)}to{transform:translateX(55px)}}
+.lift{animation:lift 7s infinite}
+@keyframes lift{0%{transform:translateY(88px);animation-timing-function:steps(13)}74.29%,100%{transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="859" height="183" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M 52 34 H 248 M 60 34 V 160 M 240 34 V 160" stroke="#30363d" stroke-width="4"/>
+<rect x="66" y="156" width="168" height="8" rx="3" fill="#8b949e"/>
+<rect class="layer" style="animation-name:layer0" x="90" y="150" width="120" height="5" rx="2" fill="#d2a8ff"/><rect class="layer" style="animation-name:layer1" x="90" y="144" width="120" height="5" rx="2" fill="#b366ff"/><rect class="layer" style="animation-name:layer2" x="90" y="138" width="120" height="5" rx="2" fill="#d2a8ff"/><rect class="layer" style="animation-name:layer3" x="90" y="132" width="120" height="5" rx="2" fill="#b366ff"/><rect class="layer" style="animation-name:layer4" x="90" y="126" width="120" height="5" rx="2" fill="#d2a8ff"/><rect class="layer" style="animation-name:layer5" x="90" y="120" width="120" height="5" rx="2" fill="#b366ff"/><rect class="layer" style="animation-name:layer6" x="90" y="114" width="120" height="5" rx="2" fill="#d2a8ff"/><rect class="layer" style="animation-name:layer7" x="90" y="108" width="120" height="5" rx="2" fill="#b366ff"/><rect class="layer" style="animation-name:layer8" x="90" y="102" width="120" height="5" rx="2" fill="#d2a8ff"/><rect class="layer" style="animation-name:layer9" x="110" y="96" width="80" height="5" rx="2" fill="#b366ff"/><rect class="layer" style="animation-name:layer10" x="110" y="90" width="80" height="5" rx="2" fill="#d2a8ff"/><rect class="layer" style="animation-name:layer11" x="110" y="84" width="80" height="5" rx="2" fill="#b366ff"/><rect class="layer" style="animation-name:layer12" x="110" y="78" width="80" height="5" rx="2" fill="#d2a8ff"/><rect class="layer" style="animation-name:layer13" x="110" y="72" width="80" height="5" rx="2" fill="#b366ff"/>
+<g class="lift"><g class="sweep"><path d="M 140 34 h 20 v 18 l -7 9 h -6 l -7 -9 z" fill="#161b22" stroke="#d2a8ff" stroke-width="1.5"/></g></g>
+<text x="290" y="50" font-size="22" font-weight="700" fill="#e6edf3">ProtoPrime3D</text>
+<text x="290" y="72" font-size="13" fill="#8b949e">My FDM 3D printing service in Banda Aceh: send an STL, get the part.</text>
+<text x="290" y="108" font-size="11" fill="#d2a8ff">Machine</text><text x="290" y="126" font-size="13" fill="#e6edf3">Bambu Lab A1 mini</text>
+<text x="470" y="108" font-size="11" fill="#d2a8ff">Build volume</text><text x="470" y="126" font-size="13" fill="#e6edf3">180 x 180 x 180 mm</text>
+<text x="650" y="108" font-size="11" fill="#d2a8ff">Layer height</text><text x="650" y="126" font-size="13" fill="#e6edf3">0.1 mm</text>
+<text x="290" y="152" font-size="11" fill="#d2a8ff">Materials</text><text x="290" y="170" font-size="13" fill="#e6edf3">PLA+, PETG, TPU</text>
+<text x="470" y="152" font-size="11" fill="#d2a8ff">Lead time</text><text x="470" y="170" font-size="13" fill="#e6edf3">2 to 5 working days</text>
+<text x="836" y="50" font-size="12" text-anchor="end" fill="#b366ff">protoprime3d.my.id</text>
+</svg>
